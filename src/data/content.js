@@ -1,116 +1,103 @@
 export const projects = [
   {
-    title: 'Face Recognition Attendance',
-    description: 'Real-time, multi-branch authentication using facial embeddings and anti-spoofing.',
-    tags: ['OpenCV', 'Python', 'Deep Learning'],
+    title: 'Drowsiness Detection System',
+    description: 'Real-time monitoring using facial landmarks and head tilt analysis to identify driver fatigue (98% accuracy).',
+    tags: ['Python', 'OpenCV', 'SVM', 'MLP'],
     liveUrl: null,
-    sourceUrl: 'https://github.com/Aravind56565657/Face_attendace_system',
+    sourceUrl: 'https://github.com/Vyshnavi-kommu/Drowsy_detection',
   },
   {
-    title: 'Emotion Analysis AI',
-    description: '92.5% accuracy in multi-class emotion detection with scalable inference.',
-    tags: ['NLP', 'PyTorch', 'Transformers'],
+    title: 'Sentiment Analysis AI',
+    description: 'BERT-based emotion classification achieving 92.5% accuracy with GPU-accelerated inference.',
+    tags: ['NLP', 'Transformers', 'BERT', 'PyTorch'],
     liveUrl: null,
-    sourceUrl: '#',
-  },
-  {
-    title: 'Job Portal',
-    description: 'A full-stack job listing platform with user authentication, role-based access, job posting, application tracking, and responsive UI for seamless recruitment management.',
-    tags: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT'],
-    liveUrl: 'https://job-portal-2bq3.vercel.app/',
-    sourceUrl: 'https://github.com/Aravind56565657/job-portal',
-  },  
-  {
-    title: 'Document Extraction',
-    description: 'Intelligent parser for structured data extraction from complex PDF layouts.',
-    tags: ['OCR', 'LayoutLM', 'Python'],
-    liveUrl: null,
-    sourceUrl: 'https://github.com/Aravind56565657/Doc-to-Data',
-  },
-  {
-    title: 'Smart Notifier',
-    description: 'Auto-classifies and summarizes emails to Telegram in real-time.',
-    tags: ['Automation', 'Telegram Bot API', 'NLP'],
-    liveUrl: null,
-    sourceUrl: '#',
+    sourceUrl: null,
   },
 ]
 
 export const skillGroups = [
-  { title: 'Frontend & UI', skills: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Vite', 'Next.js'] },
-  { title: 'AI & Intelligence', skills: ['Python', 'TensorFlow', 'LangChain', 'OpenAI API', 'RAG Systems', 'Hugging Face'] },
-  { title: 'Backend & Core', skills: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'REST APIs', 'C++'] },
-  { title: 'DevOps & Tools', skills: ['Git', 'Docker', 'AWS', 'Linux', 'Figma', 'Postman'] },
+  { title: 'Programming & Web', skills: ['Python', 'Java', 'HTML', 'CSS', 'SQL'] },
+  { title: 'AI & Engineering', skills: ['NLP', 'Deep Learning', 'OOPS', 'DSA', 'Operating Systems'] },
+  { title: 'Data & Tools', skills: ['Data Analysis', 'ETL Basics', 'Documentation', 'Testing'] },
+  { title: 'Soft Skills', skills: ['Critical Thinking', 'Decision Making', 'Project Ownership'] },
 ]
 
 /**
  * Certifications – add image paths for each cert.
- * Place images in public/certificates/ (e.g. public/certificates/aicte-bootcamp.jpg)
+ * Place images in public/certificates/
  */
 export const certifications = [
-  { title: 'AICTE Bootcamp', issuer: 'AICTE', image: '/certificates/Aicte-bootcamp.jpg' },
-  { title: 'AICTE Bootcamp Volunteer', issuer: 'AICTE', image: '/certificates/Aicte-Bootcamp-volunteer.jpg' },
-  { title: 'AI Internship', issuer: '4SightAI', image: '/certificates/AI-Intern.jpg' },
-  { title: 'C Programming', issuer: 'Technical', image: '/certificates/C-language.jpg' },
-  { title: 'Smart Idea Challenge', issuer: 'Innovation Contest', image: '/certificates/smart-idea-challenge.jpg' },
-  { title: 'Smart Irrigation Project', issuer: 'Engineering Project', image: '/certificates/smart-irrigation.jpg' },
-  { title: 'Student Coordinator', issuer: 'Leadership', image: '/certificates/student-coordinator.jpg' },
+  { title: 'Data Analytics', issuer: 'Deloitte', image: '/certificates/deloitee.jpeg' },
+  { title: 'AWS Cloud Foundations', issuer: 'AWS', image: '/certificates/aws.jpeg' },
+  { title: 'AI Fundamentals', issuer: 'IBM', image: '/certificates/ibm.jpeg' },
+  { title: 'Zero Trust Associate', issuer: 'Zscaler', image: '/certificates/zscaler.jpeg' },
 ]
 
 /**
  * Beyond the Code – personal narrative, philosophy, interests.
- * Edit to reflect your story.
  */
 export const about = {
   mission:
-    "I build systems that think, adapt, and scale — but I believe the best engineers are shaped by curiosity beyond the screen.",
+    "AI and Data Science Engineering graduate with strong analytical and technical skills, seeking an Engineering Analyst Trainee role to support data-driven decision-making.",
   education: {
     degree: "B.Tech in CSE (Data Science)",
-    college: "RVR & JC College of Engineering",
-    cgpa: "8.6",
+    college: "R.V.R. & J.C. COLLEGE OF ENGINEERING",
+    cgpa: "8.98",
   },
   focus: [
-    "Large language models & agentic workflows",
-    "Intelligent automation & RAG systems",
-    "Full-stack products with AI at the core",
+    "NLP & Deep Learning",
+    "Data Engineering & ETL",
+    "Full-stack AI systems",
   ],
   drive: [
     {
       icon: "🚀",
       title: "Impact over hype",
-      text: "I care about solving real problems — from attendance automation to document extraction — not chasing buzzwords.",
+      text: "I care about solving real problems — from data analysis to AI-driven insights — not chasing buzzwords.",
     },
     {
       icon: "📚",
-      title: "Learn in public",
-      text: "Teaching clarifies thinking. I share what I build and learn to stay accountable and help others grow.",
+      title: "Continuous Learning",
+      text: "Technology evolves fast. I stay updated with the latest in AI and data engineering to build better systems.",
     },
     {
       icon: "⚡",
-      title: "Ship fast, iterate smarter",
-      text: "Done is better than perfect. I focus on getting working solutions out, then improving based on feedback.",
+      title: "Efficiency First",
+      text: "Optimizing data pipelines and training models for speed and accuracy is my core focus.",
     },
   ],
   beyond: {
     headline: "When I'm not coding",
     items: [
-      "Exploring AI papers and open-source projects",
-      "Contributing to campus tech events and bootcamps",
-      "Tinkering with automation and side projects",
+      "Exploring AI research papers",
+      "Contributing to technical communities",
+      "Optimizing data workflows",
     ],
   },
 }
 
-export const positions = [
+export const experience = [
   {
-    title: 'Student Coordinator',
-    org: 'College Fests & Cultural Events',
-    description: 'Organized college fests and cultural events, managing logistics, planning, and execution to enhance student engagement.',
+    title: 'Data Engineer Intern',
+    org: 'AWS, AICTE',
+    period: 'Jan – March 2025',
+    tags: ['Data Pipelines', 'ETL', 'AWS'],
+    points: [
+      'Optimized data pipelines, improving processing efficiency by 30% and reducing latency by 15% in real-time systems.',
+      'Conducted performance benchmarking of ETL workflows, identifying bottlenecks and reducing job runtime by 25%.',
+      'Managed and transformed over 2TB of structured and unstructured datasets for business insights.',
+    ],
   },
   {
-    title: 'Member',
-    org: 'Student Integrated Committee',
-    description: 'Actively contributed to student welfare initiatives and supported event coordination and campus activities.',
+    title: 'AI - ML Intern',
+    org: 'Google, AICTE',
+    period: 'April – June 2024',
+    tags: ['Machine Learning', 'Neural Networks', 'Python'],
+    points: [
+      'Tuned machine learning models that achieved over 92% accuracy on real-world classification tasks.',
+      'Optimized neural networks, improving performance across 4+ diverse datasets.',
+      'Performed error analysis and feature engineering to improve model robustness and consistency.',
+    ],
   },
 ]
 
@@ -120,7 +107,6 @@ export const navLinks = [
   { label: 'Work', href: '#projects' },
   { label: 'Skills', href: '#skills' },
   { label: 'Certifications', href: '#certifications' },
-  { label: 'Leadership', href: '#leadership' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -128,7 +114,7 @@ export const navLinks = [
 export const profileImage = '/profile.jpg'
 
 export const contact = {
-  email: 'aravindkumar23567@gmail.com',
-  linkedIn: 'https://www.linkedin.com/in/aravind-kumar-maradana-209061290/',
-  github: 'https://github.com/Aravind56565657',
+  email: 'kommuvyshnavi28@gmail.com',
+  linkedIn: 'https://www.linkedin.com/in/kommu-vyshnavi-759a80290/',
+  github: 'https://github.com/Vyshnavi-kommu',
 }

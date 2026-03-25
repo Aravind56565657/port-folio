@@ -7,9 +7,9 @@ export default function Footer() {
     <footer id="footer" className="footer-section animate-footer" ref={ref}>
       <div className="wrap">
         <p className="footer-built">
-          Designed &amp; Built with by <strong>Aravind Kumar</strong>
+          Designed &amp; Built with by <strong>Kommu Vyshnavi</strong>
         </p>
-        <p className="footer-tag">&lt;Aravind /&gt;</p>
+        <p className="footer-tag">&lt;Vyshnavi /&gt;</p>
         <p className="footer-copy">© 2026 All rights reserved.</p>
       </div>
     </footer>

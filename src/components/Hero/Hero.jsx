@@ -30,13 +30,13 @@ export default function Hero() {
             Hello, I'm
           </p>
           <h1 className="hero-title animate-hero" ref={titleRef}>
-            Aravind Kumar
+            Kommu Vyshnavi
           </h1>
           <p className="hero-subtitle animate-hero" ref={subtitleRef}>
-            Architecting the Future of AI
+            Engineering Data-Driven AI Solutions
           </p>
           <p className="hero-tagline animate-hero" ref={taglineRef}>
-            Bridging the gap between analytical AI and immersive web interfaces.
+            Specializing in NLP, Deep Learning, and end-to-end Data Engineering.
           </p>
           <div className="hero-actions animate-hero" ref={actionsRef}>
             <a href="#projects" className="btn btn-primary">
@@ -52,7 +52,7 @@ export default function Hero() {
             <div className="hero-profile-ring" />
             <div className={`hero-profile-flip ${flipped ? 'flipped' : ''}`}>
               <div className="hero-profile-front">
-                <span>AK</span>
+                <span>VK</span>
               </div>
               <div className="hero-profile-back">
                 {imageError ? (
@@ -60,7 +60,7 @@ export default function Hero() {
                 ) : (
                   <img
                     src={profileImage}
-                    alt="Aravind Kumar"
+                    alt="Kommu Vyshnavi"
                     onError={() => setImageError(true)}
                   />
                 )}
@@ -69,15 +69,15 @@ export default function Hero() {
           </div>
           <div className="hero-stats animate-hero" ref={statsRef}>
             <div className="hero-stat">
-              <span className="hero-stat-value">8.6</span>
+              <span className="hero-stat-value">8.98</span>
               <span className="hero-stat-label">CGPA</span>
             </div>
             <div className="hero-stat">
-              <span className="hero-stat-value">10+</span>
+              <span className="hero-stat-value">2</span>
               <span className="hero-stat-label">Projects</span>
             </div>
             <div className="hero-stat">
-              <span className="hero-stat-value">AI</span>
+              <span className="hero-stat-value">Data</span>
               <span className="hero-stat-label">Intern</span>
             </div>
           </div>

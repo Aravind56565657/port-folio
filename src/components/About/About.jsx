@@ -4,7 +4,7 @@ import { about } from '../../data/content'
 import './About.css'
 
 export default function About() {
-  const { mission, education, focus, drive, beyond } = about
+  const { mission, education, focus } = about
 
   return (
     <Section
@@ -35,25 +35,6 @@ export default function About() {
           <span className="about-label">Currently focused on</span>
           <ul className="about-focus-list">
             {focus.map((item, i) => (
-              <li key={i}>{item}</li>
-            ))}
-          </ul>
-        </AnimateReveal>
-
-        <div className="about-drive">
-          {drive.map((item, i) => (
-            <AnimateReveal key={i} className="about-drive-card" delay={80 + i * 60}>
-              <span className="about-drive-icon" aria-hidden>{item.icon}</span>
-              <h4 className="about-drive-title">{item.title}</h4>
-              <p className="about-drive-text">{item.text}</p>
-            </AnimateReveal>
-          ))}
-        </div>
-
-        <AnimateReveal className="about-beyond" delay={200}>
-          <h4 className="about-beyond-headline">{beyond.headline}</h4>
-          <ul className="about-beyond-list">
-            {beyond.items.map((item, i) => (
               <li key={i}>{item}</li>
             ))}
           </ul>
