@@ -1,6 +1,6 @@
-# Aravind Kumar – Portfolio
+# Kommu Vyshnavi – Portfolio
 
-Single-page portfolio built with **React** and **Vite**. Content and contact: Aravind Kumar (AI & Full Stack).
+Single-page portfolio built with **React** and **Vite**. Content and contact: Kommu Vyshnavi (Data Science & AI Engineer).
 
 ## Run locally
 
@@ -41,9 +41,7 @@ Output is in `dist/`. Deploy to Vercel, Netlify, or GitHub Pages.
 
 ---
 
-## Profile photo
-
-Place your photo at `public/profile.jpg`. The hero section flips between "AK" initials and your photo every 3.5 seconds. To change the path, edit `profileImage` in `src/data/content.js`.
+Place your photo at `public/profile.jpg`. The hero section flips between "VK" initials and your photo every 3.5 seconds. To change the path, edit `profileImage` in `src/data/content.js`.
 
 ## Certificates
 
@@ -59,6 +57,6 @@ Place certificate images in `public/certificates/`. Update paths in `src/data/co
 
 ## Contact
 
-- **Email**: aravindkumar23567@gmail.com
-- **LinkedIn**: [Aravind Kumar Maradana](https://www.linkedin.com/in/aravind-kumar-maradana-209061290/)
-- **GitHub**: [Aravind56565657](https://github.com/Aravind56565657)
+- **Email**: kommuvyshnavi28@gmail.com
+- **LinkedIn**: [Kommu Vyshnavi](https://www.linkedin.com/in/kommu-vyshnavi-759a80290/)
+- **GitHub**: [Vyshnavi-kommu](https://github.com/Vyshnavi-kommu)
